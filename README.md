@@ -2,9 +2,7 @@
 
 <img src="docs/media/blocksync-demo.gif" alt="BlockSync app demo" width="100%" />
 
-# 🦜 BlockSync 🎓
-
-### "One Block, Always Connected"
+# 🦜 BlockSync: One Block, Always Connected 🎓
 
 **One place for your block's announcements, schedules, deadlines, events, and more.**
 
