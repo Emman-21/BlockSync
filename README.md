@@ -34,7 +34,7 @@ It works as an installable **PWA**, so it keeps working even when your connectio
 - **🦜 v0.4.0** — Introduced Drumpyy, an animated AI assistant for subjects, instructors, schedules, deadlines, and events.
 - **✨ v0.5.0** — Renamed the app to BlockSync, with offline access and app installation.
 
-**More updates are coming. Stay tuned!!**
+**More updates are coming. Stay tuned!!!**
 
 ## ✨ Features
 
