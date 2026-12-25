@@ -20,7 +20,7 @@
 
 ---
 
-## 📖 About
+## 📖 About.
 
 **BlockSync** is a web app made for our block (IT-NT 3108) so everyone stays updated without digging through group chats. Students can check what's due, what's coming up, and what's new. Admins can post and manage everything in one dashboard.
 
