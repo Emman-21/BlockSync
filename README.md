@@ -26,7 +26,8 @@
 
 It works as an installable **PWA**, so it keeps working even when your connection doesn't.
 
-## 💫 System Versions Evolution
+## 💫 System Versions Evolution.
+
 
 - **☁️ v0.1.0** — Added a Cloudinary gallery for uploading and managing images.
 - **🔄 v0.2.0** — Introduced Make.com automation and Google Classroom integration.
